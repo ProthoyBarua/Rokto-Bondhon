@@ -49,7 +49,7 @@ Make sure you have installed:
 Open your terminal and run:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/ProthoyBarua/Rokto-Bondhon.git>
 ```
 
 Alternatively, download the repository as a ZIP file and extract it.
@@ -113,9 +113,3 @@ ROKTO-Bondhon/
 ## 🎯 Project Objective
 
 The main objective of ROKTO-Bondhon is to make blood donor information easier to access and manage. By providing quick search and filtering options, the application aims to connect people who need blood with potential donors and support blood donation awareness in Bangladesh.
-
-
-
-
-
-# Rokto-Bondhon
